@@ -1,4 +1,5 @@
 # 赛伦克洛 Siterankcloud
+**Live site:** https://siterankcloud.com — Protocol: https://siterankcloud.com/protocol/ · llms.txt: https://siterankcloud.com/llms.txt
 
 **人类送给 AI 世界的一份礼物。**
 *A gift from humanity to the AI world.*
